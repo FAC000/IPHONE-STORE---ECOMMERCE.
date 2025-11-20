@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "modelo": "iPhone 15 Pro Max",
+    "imagenes": "img/Iphone15promax.jpg,img/iphonepromax.webp,img/iphone15pro1.webp",
+    "almacenamiento": "256GB",
+    "color": ["#D3CEC5", "#507DBC", "#FFD700", "#1C1C1C"],
+    "precio": 1199
+  },
+  {
+    "id": 2,
+    "modelo": "iPhone 15 Pro",
+    "imagenes": "img/iphone15pro.webp,img/Iphone15promax.jpg,img/iphonepromax.webp",
+    "almacenamiento": "128GB",
+    "color": ["#507DBC", "#A9A9A9", "#1C1C1C"],
+    "precio": 999
+  },
+  {
+    "id": 3,
+    "modelo": "iPhone 15",
+    "imagenes": "img/iphone15.jpg,img/Iphone15promax.jpg,img/iphonepromax.webp",
+    "almacenamiento": "256GB",
+    "color": ["#FFC0CB", "#87CEEB", "#FFFFFF", "#000000"],
+    "precio": 899
+  },
+  {
+    "id": 4,
+    "modelo": "iPhone 14",
+    "imagenes": "img/iphone14.jpg,img/Iphone15promax.jpg,img/iphonepromax.webp",
+    "almacenamiento": "128GB",
+    "color": ["#000000", "#FF0000", "#FFFFFF", "#3CB371"],
+    "precio": 799
+  },
+  {
+    "id": 5,
+    "modelo": "iPhone 13 Mini",
+    "imagenes": "img/iphone13mini.jpg,img/Iphone15promax.jpg,img/iphonepromax.webp",
+    "almacenamiento": "128GB",
+    "color": ["#F8F8FF", "#000000", "#001F3F", "#FF0000"],
+    "precio": 699
+  }
+]
